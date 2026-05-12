@@ -1,0 +1,32 @@
+<header class="navbar-root">
+    <div class="navbar-inner">
+
+        <!-- Logo -->
+        <a routerLink="/catalog" class="logo-wrap">
+            <div class="logo-hex">
+                <div class="logo-hex-inner"></div>
+            </div>
+            <span class="logo-text">NEXUS<span class="logo-accent">VAULT</span></span>
+        </a>
+
+        <!-- Nav -->
+        <nav class="nav-links">
+            <a routerLink="/catalog" routerLinkActive="active" class="nav-item">
+                ▦ Catálogo
+            </a>
+            <a routerLink="/register" routerLinkActive="active" class="nav-item">
+                + Registrar
+            </a>
+            <a routerLink="/categories" routerLinkActive="active" class="nav-item">
+                ⊞ Categorías
+            </a>
+        </nav>
+
+        <!-- Right -->
+        <div class="nav-right">
+            <span class="game-count-label">{{ gamesCount }} juegos</span>
+            <div class="divider"></div>
+            <div class="avatar">P1</div>
+        </div>
+    </div>
+</header>

@@ -1,0 +1,30 @@
+.page-header {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    margin-bottom: 2rem;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.page-label {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 0.75rem;
+    letter-spacing: 0.2em;
+    color: #FF4B1F;
+    text-transform: uppercase;
+    margin-bottom: 0.4rem;
+}
+
+.page-title {
+    font-family: 'Bebas Neue', cursive;
+    font-size: 3rem;
+    letter-spacing: 0.05em;
+    margin: 0;
+    color: #E2EAF4;
+}
+
+.ember-glow {
+    color: #FF4B1F;
+    text-shadow: 0 0 20px rgba(255, 75, 31, 0.9), 0 0 40px rgba(255, 75, 31, 0.5);
+}

@@ -1,0 +1,35 @@
+<div class="hero">
+    <div class="hero-bg-glow glow-right"></div>
+    <div class="hero-bg-glow glow-left"></div>
+    <div class="grid-art"></div>
+
+    <div class="hero-inner">
+        <div class="hero-label">// Biblioteca principal</div>
+        <h1 class="hero-title">Tu <span class="neon-glow">Colección</span></h1>
+        <p class="hero-sub">Gestiona y explora tu biblioteca de videojuegos con información detallada y categorización.
+        </p>
+
+        <!-- Filters -->
+        <div [formGroup]="filterForm" class="filters">
+            <div class="search-wrap">
+                <span class="search-icon">🔍</span>
+                <input class="game-input search-input" type="text" placeholder="Buscar juego..."
+                  formControlName="search"   />
+            </div>
+
+            <select class="game-input" formControlName="category" >
+                <option value="">Todas las categorías</option>
+                @for (category of categories; track category) {
+                <option [value]="category.id">{{ category.name }}</option>
+                }
+            </select>
+
+            <select class="game-input" formControlName="platform">
+                <option value="">Todas las plataformas</option>
+                @for (platform of platforms; track platform) {
+                <option [value]="platform.id">{{ platform.name }}</option>
+                }
+            </select>
+        </div>
+    </div>
+</div>

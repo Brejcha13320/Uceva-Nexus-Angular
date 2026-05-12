@@ -1,0 +1,28 @@
+@if (getShowCreateCategoryForm()) {
+  <div [formGroup]="createCategoryForm" class="new-cat-form">
+    <div class="form-section-label">Crear nueva categoría</div>
+    <div class="form-row">
+      <div class="field">
+        <label class="field-label">Nombre *</label>
+        <input class="game-input" type="text" placeholder="Ej. Souls-like" formControlName="name">
+      </div>
+      <div class="field">
+        <label class="field-label">Color</label>
+        <select class="game-input" formControlName="color">
+          <option value="">Seleccione un color</option>
+          @for(color of colorService.colorNamesOptions; track color){
+            <option [value]="color.colorKey">{{ color.label }}</option>
+          }
+        </select>
+      </div>
+      <div class="field field-btn">
+        <label class="field-label">&nbsp;</label>
+        <button class="btn-ember" (click)="createCategory()" >Crear</button>
+      </div>
+    </div>
+    <div class="field" style="margin-top:0.75rem">
+      <label class="field-label">Descripción</label>
+      <input class="game-input" type="text" placeholder="Descripción breve de la categoría..." formControlName="description">
+    </div>
+  </div>
+}

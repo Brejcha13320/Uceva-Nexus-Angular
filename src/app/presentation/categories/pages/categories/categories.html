@@ -1,0 +1,5 @@
+<div class="page-inner">
+    <app-header-categories />
+    <app-create-category />
+    <app-list-categories [categories]="categories" (onDeleteCategory)="deleteCategory($event)" />
+</div>

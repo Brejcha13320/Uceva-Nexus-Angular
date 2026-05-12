@@ -1,0 +1,13 @@
+<div class="cat-grid">
+    @for(category of categories; track category.id){
+        <div class="cat-card">
+            <div class="cat-card-top">
+                <div class="cat-info">
+                    <div class="cat-name" [style.color]="getColor(category.color)">{{ category.name }}</div>
+                </div>
+                <button class="del-btn" (click)="deleteCategory(category.id)" title="Eliminar">✕</button>
+            </div>
+            <p class="cat-desc">{{ category.description }}</p>
+        </div>
+    }
+</div>

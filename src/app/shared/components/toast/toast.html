@@ -1,0 +1,4 @@
+@let t = toastService.toast();
+<div class="toast" [class.show]="t.visible" [class.error]="t.isError">
+    {{ t.text }}
+</div>

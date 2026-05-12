@@ -1,0 +1,65 @@
+.cat-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 1rem;
+}
+
+.cat-card {
+    background: #141B2D;
+    border: 1px solid #243050;
+    border-radius: 6px;
+    padding: 1.25rem;
+    transition: all 0.2s;
+}
+
+.cat-card:hover {
+    border-color: rgba(123, 47, 255, 0.33);
+    box-shadow: 0 8px 30px rgba(123, 47, 255, 0.1);
+}
+
+.cat-card-top {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.75rem;
+    margin-bottom: 0.75rem;
+}
+
+.cat-info {
+    flex: 1;
+}
+
+.cat-name {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-weight: 700;
+    font-size: 1rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+}
+
+.cat-desc {
+    font-size: 0.8rem;
+    color: #8FA3C4;
+    line-height: 1.5;
+    margin: 0 0 1rem;
+}
+
+.del-btn {
+    background: transparent;
+    border: 1px solid #243050;
+    color: #5A6A8A;
+    width: 28px;
+    height: 28px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.75rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s;
+    flex-shrink: 0;
+}
+
+.del-btn:hover {
+    border-color: rgba(255, 75, 31, 0.27);
+    color: #FF4B1F;
+}

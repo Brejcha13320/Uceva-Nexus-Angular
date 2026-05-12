@@ -1,0 +1,1 @@
+export type ColorKey = 'neon' | 'plasma' | 'ember' | 'pulse' | 'gold';

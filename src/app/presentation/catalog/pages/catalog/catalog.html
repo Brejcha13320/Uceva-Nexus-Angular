@@ -1,0 +1,51 @@
+<app-hero [categories]="categories" [platforms]="platforms" (onFilter)="onFilter($event)" ></app-hero>
+
+<!-- <div class="hero">
+    <div class="hero-bg-glow glow-right"></div>
+    <div class="hero-bg-glow glow-left"></div>
+    <div class="grid-art"></div>
+
+    <div class="hero-inner">
+        <div class="hero-label">// Biblioteca principal</div>
+        <h1 class="hero-title">Tu <span class="neon-glow">Colección</span></h1>
+        <p class="hero-sub">Gestiona y explora tu biblioteca de videojuegos con información detallada y categorización.
+        </p>
+        <div class="filters">
+            <div class="search-wrap">
+                <span class="search-icon">🔍</span>
+                <input class="game-input search-input" type="text" placeholder="Buscar juego..."
+                    [(ngModel)]="searchQuery" />
+            </div>
+
+            <select class="game-input" [(ngModel)]="filterCat">
+                <option value="">Todas las categorías</option>
+                @for (cat of gameService.getCategoryNames(); track cat) {
+                <option [value]="cat">{{ cat }}</option>
+                }
+            </select>
+
+            <select class="game-input" [(ngModel)]="filterPlat">
+                <option value="">Todas las plataformas</option>
+                @for (p of platforms; track p) {
+                <option [value]="p">{{ p }}</option>
+                }
+            </select>
+        </div>
+    </div>
+</div> -->
+
+<!-- Grid -->
+<div class="page-inner">
+    @if (filtered().length) {
+    <div class="games-grid">
+        @for (game of filtered(); track game.id) {
+        <app-game-card [game]="game" />
+        }
+    </div>
+    } @else {
+    <div class="empty-state">
+        <div class="empty-title">SIN RESULTADOS</div>
+        <p class="empty-sub">Prueba con otros filtros o registra nuevos juegos.</p>
+    </div>
+    }
+</div>

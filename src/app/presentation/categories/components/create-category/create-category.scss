@@ -1,0 +1,66 @@
+.new-cat-form {
+    background: #0D1220;
+    border: 1px solid rgba(255, 75, 31, 0.27);
+    border-radius: 6px;
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.form-section-label {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 0.75rem;
+    letter-spacing: 0.18em;
+    color: #FF4B1F;
+    text-transform: uppercase;
+    margin-bottom: 1.25rem;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr auto;
+    gap: 1rem;
+    align-items: end;
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+}
+
+.field-btn {
+    justify-content: flex-end;
+}
+
+.field-label {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 0.7rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: #8FA3C4;
+    margin-bottom: 0.4rem;
+}
+
+.game-input {
+    background: #080C14;
+    border: 1px solid #243050;
+    color: #E2EAF4;
+    font-family: 'Barlow', sans-serif;
+    padding: 0.625rem 0.875rem;
+    border-radius: 4px;
+    outline: none;
+    font-size: 0.9rem;
+    transition: border-color 0.2s;
+}
+
+.game-input:focus {
+    border-color: #FF4B1F;
+    box-shadow: 0 0 0 3px rgba(255, 75, 31, 0.12);
+}
+
+.game-input::placeholder {
+    color: #5A6A8A;
+}
+
+select.game-input option {
+    background: #080C14;
+}
